@@ -1,6 +1,6 @@
-package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.controller;
-import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.model.UsuariosModel;
-import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.service.UsuarioService;
+package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.controller;
+import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.model.UsuariosModel;
+import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.service.UsuarioService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

@@ -1,4 +1,4 @@
-package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.model;
+package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.model;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;

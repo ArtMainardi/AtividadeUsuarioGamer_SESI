@@ -1,6 +1,6 @@
-package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.service;
-import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.model.UsuariosModel;
-import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.repository.UsuarioRepository;
+package com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.service;
+import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.model.UsuariosModel;
+import com.AtvidadeUsuariosGamer.UsuarioGamerAPI.usuarioGamerCRUD.repository.UsuarioRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
